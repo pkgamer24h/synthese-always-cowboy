@@ -50,11 +50,35 @@ Ce qui est important pour ce public : ...
 
 Insérez l'image ici
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour la signalisation et les consignes) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et lumineuse : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : 
+1. Rustique / Ranch (chaleureux et brut)
+
+• Cuir foncé (#5C3A28) : base solide pour les meubles ou les accents.
+• Bronze / Terre brûlée (#CB7E34) : chaleur et rappel métallique.
+• Kaki mat (#A99A6F) : neutre inspiré du camo et des tissus utilitaires.
+• Crème / Lin (#EFE8DC) : respirabilité sur les murs ou textiles.
+• Vert forêt / Sarcelle vieilli (#3F5E4D ou #447170) : profondeur en accent.
+
+2. Campagne chic / Provençal (lumineux et doux)
+
+• Blanc cassé / Craie (#F5F2EB) : fond lumineux.
+• Sauge / Romarin (#8C9A84) : touche botanique apaisante.
+• Bleu ardoise / Poudré (#6C8496) : clin d'œil aux volets et céramiques.
+• Argile / Beige chaud (#CBB9A3) : transition naturelle.
+• Laiton vieilli (#B39252) : quincaillerie et luminaires.
+
+3. Western moderne (contraste affirmé)
+
+• Noir charbon / Encre (#232323) : structure graphique.
+• Terracotta (#B85D3B) : énergie désertique.
+• Turquoise patiné (#4E8D8A) : accent classique façon bijou/boucle.
+• Sable (#D8C7B2) : fond neutre
+
+    - Quel est le lien avec le projet? Vibe country
+- Typographies (au moins 2 graisses, pour la signalisation et les consignes) : Rye Regular : utilisée pour le logo, les titres et la signalisation afin de conserver le style Western et cowboy.
+  
+    - Quel est le lien avec le projet? Vibe country
+- Ambiance sonore et lumineuse : musique country de toute genre
 
 ## 4. La maquette
 
