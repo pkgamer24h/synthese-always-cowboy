@@ -23,7 +23,7 @@
 
 - **Emplacement :** Restaurant intérieur et extérieur, avec terrasse aménagée.
 - **Forme du bâtiment :** Rectangle ou carré.
-- **Éclairage :** Lumières contrôlables de type DJ ou concert.
+- **Éclairage :** Lumières contrôlables avec un pad MIDI ou iPad fix de type DJ ou concert.
 - **Électricité :** Installation adaptée aux équipements audiovisuels et interactifs.
 - **Aménagement :** Espaces de circulation sécuritaires entre les tables.
 - **Accessibilité :** Accès adapté aux personnes à mobilité réduite.
@@ -51,16 +51,17 @@ Le restaurant devient un véritable terrain de jeu western où chaque visite est
 **Durée et capacité :**
 - Capacité maximale visée : 200 personnes, sous réserve des normes et autorisations.
 - Durée moyenne d'une visite : 1 h 30 à 3 h.
-- Activités de tir accessibles pendant les périodes autorisées.
-- Compétitions et soirées thématiques.
+- Activités de tir accessibles durant les temps d'attente.
+- Compétitions tous les jours.
 
 **Opérateurs et personnel :**
-- Environ 45 employés au total, répartis entre les différentes équipes et les horaires de travail.
-- Serveurs et personnel de bar.
-- Personnel de cuisine.
-- Animateurs et responsables des jeux.
-- Techniciens responsables des équipements interactifs.
-- Gestionnaire et personnel de sécurité.
+- Environ 90 employés au total, répartis entre les différentes équipes et les horaires de travail.
+- Serveurs et personnel de bar. 50
+- Personnel de cuisine. 10
+- Animateurs et responsables des jeux. 5
+- Techniciens responsables des équipements interactifs. 10
+- Gestionnaire et personnel de sécurité. 10
+- Surplus
 
 ## Les éléments importants appliqués au projet
 
@@ -86,6 +87,8 @@ Le restaurant est organisé en plusieurs espaces :
 - Signaux sonores lorsqu'une cible est atteinte.
 - Classements lumineux pour les compétitions.
 - Effets sonores western lors des animations.
+- Animatronix
+- Panneaux led tout autour 
 
 ### Interactivité et agentivité
 Les visiteurs peuvent :
@@ -215,13 +218,12 @@ Le restaurant présente un décor inspiré d'un saloon moderne :
 ## Préproduction
 
 **Tâches :**
-- Réaliser une étude de marché.
 - Définir le concept et le budget.
 - Trouver un local commercial adapté.
 - Concevoir les plans du restaurant.
-- Rechercher les fournisseurs d'équipements interactifs.
+- Recherche de fournisseurs pour les équipements interactifs.
 
-**Intervenants :** Entrepreneur, architecte, designer, conseiller financier et spécialistes des jeux interactifs.
+**Intervenants :** Entrepreneur, architecte, designer, conseiller financier et spécialistes
 
 **Livrable de fin de phase :** Plan d'affaires, plans préliminaires et budget de réalisation.
 
@@ -273,47 +275,21 @@ Le restaurant présente un décor inspiré d'un saloon moderne :
 
 **Risque 1 :** Collision entre les visiteurs pendant les activités.
 
-**Solution :** Délimiter les zones de jeu, prévoir des voies de circulation et imposer des règles de déplacement.
+**Solution :** Délimiter les zones de jeu par tables, prévoir des voies de circulation et imposer des règles de déplacement.
 
 **Risque 2 :** Mauvaise utilisation des équipements de tir.
 
 **Solution :** Utiliser exclusivement des équipements récréatifs sécuritaires, comme des systèmes laser ou infrarouges sans projectiles, et former les visiteurs.
 
-**Risque 3 :** Interférence entre les activités et le service de restauration.
-
-**Solution :** Séparer les zones de jeu des zones de cuisine et protéger les espaces de service.
-
-**Risque 4 :** Défaillance technique ou électrique.
-
-**Solution :** Prévoir des inspections régulières et des systèmes d'arrêt d'urgence.
-
-**Risque 5 :** Dépassement de la capacité autorisée.
-
-**Solution :** Contrôler les entrées et respecter les limites de capacité, les normes incendie et les exigences d'accessibilité.
-
 # 6. LE PLAN DE FINANCEMENT
 
 Le projet sera développé en trois paliers afin de permettre une progression selon les moyens financiers disponibles.
 
-| Palier | Objectif de financement | Récompense |
-|---|---:|---|
-| 1 – Le Petit Ranch | 90 000 $ | Carte de membre fondateur, rabais et invitation à l'ouverture. |
-| 2 – Le Grand Saloon | 320 000 $ | Accès VIP, repas offerts, activités privées et reconnaissance comme contributeur. |
-| 3 – Le Royaume Cowboy | 800 000 $ | Expérience VIP complète, événements privés et reconnaissance permanente comme partenaire fondateur. |
-
-*Les montants représentent des objectifs de financement cumulés et non trois montants à additionner. Les récompenses seront offertes selon des conditions et des quantités définies dans la campagne.*
-
-## Palier 1 – Le Petit Ranch
-
-Permet de lancer une première version du restaurant avec un bar, une cuisine et une zone de tir interactive.
-
-## Palier 2 – Le Grand Saloon
-
-Permet d'agrandir les installations, d'ajouter plusieurs zones de jeu et d'améliorer l'expérience des visiteurs.
-
-## Palier 3 – Le Royaume Cowboy
-
-Permet de développer un grand complexe de divertissement avec plusieurs parcours, des espaces thématiques et une installation immersive complète.
+| Palier | Récompense |
+|---|---|
+| 1 – Le Petit Ranch | Carte de membre fondateur, rabais et invitation à l'ouverture. |
+| 2 – Le Grand Saloon | Accès VIP, repas offerts, activités privées et reconnaissance comme contributeur. |
+| 3 – Le  Farwest | Expérience VIP complète, événements privés et reconnaissance permanente comme partenaire fondateur. |
 
 ## Promotion de la campagne
 
