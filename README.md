@@ -1,4 +1,3 @@
-<img width="789" height="517" alt="PLAN" src="https://github.com/user-attachments/assets/93f5f0f6-ea47-4d6f-9e7c-3655fe1898bc" />
 # ALWAYS COWBOY
 ## SHOOT, EAT AND DRINK.
 *Tire, mange et bois.*
@@ -176,6 +175,8 @@ Le mélange d'une typographie western et d'une typographie moderne permet de con
 
 ## Plan du lieu et parcours du visiteur
 
+<img width="789" height="517" alt="PLAN" src="https://github.com/user-attachments/assets/93f5f0f6-ea47-4d6f-9e7c-3655fe1898bc" />
+
 Le restaurant comprend les espaces suivants :
 
 1. Entrée et accueil.
@@ -191,6 +192,8 @@ Le parcours commence à l'accueil, continue vers les tables et les différentes 
 
 ## Scénario d'interaction
 
+<img width="747" height="499" alt="SENARIO" src="https://github.com/user-attachments/assets/a6bc261f-e909-4683-a6f1-f3f4856ed194" />
+
 **Action du visiteur → Réaction de l'installation**
 
 1. Le client choisit une activité.
@@ -203,6 +206,8 @@ Le parcours commence à l'accueil, continue vers les tables et les différentes 
 8. Le joueur peut consulter son résultat.
 
 ## Montage visuel de l'installation en situation
+
+<img width="788" height="507" alt="ENSEMBLE" src="https://github.com/user-attachments/assets/e7601b36-71ef-42eb-8ab0-fca2d3e2fdf1" />
 
 Le restaurant présente un décor inspiré d'un saloon moderne :
 
