@@ -1,3 +1,4 @@
+<img width="789" height="517" alt="PLAN" src="https://github.com/user-attachments/assets/93f5f0f6-ea47-4d6f-9e7c-3655fe1898bc" />
 # ALWAYS COWBOY
 ## SHOOT, EAT AND DRINK.
 *Tire, mange et bois.*
